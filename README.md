@@ -74,7 +74,7 @@ future-pulse-de/
 
 ## Redaktionsbetrieb für Agenten
 
-Der aktuelle Ablauf und seine Phase-1-Grenzen stehen in [docs/REDAKTIONSBETRIEB.md](docs/REDAKTIONSBETRIEB.md). Die folgenden allgemeinen Repository-Anleitungen sind keine Agentenfreigabe: insbesondere kein direkter Push/Merge nach `main` und keine Veröffentlichung in Phase 1. Abacus-Automatisierung ist deaktiviert; produktive Zeitplanung ist nicht aktiviert.
+Der freigegebene NEO-Produktivbetrieb (Di/Fr 09:00 Europe/Berlin) steht in [docs/REDAKTIONSBETRIEB.md](docs/REDAKTIONSBETRIEB.md). Artikel ausschließlich über Feature-Branch und PR mit unabhängigem Schlussreview und grüner CI veröffentlichen. Reguläre PR-Merges sind freigegeben; direkte Agenten-Pushes nach `main` bleiben verboten. Die folgenden allgemeinen Anleitungen erweitern diese Rechte nicht. Abacus bleibt deaktiviert.
 
 ## ✏️ Neuen Blog-Artikel erstellen
 
@@ -132,7 +132,7 @@ git push origin main
 
 ---
 
-> **Hinweis für Agenten:** Die folgenden Deployment-Informationen beschreiben den allgemeinen Repository-/Website-Ablauf, nicht den Agentenbetrieb. Agenten dürfen in Phase 1 nicht direkt nach `main` pushen oder mergen; es erfolgt keine Veröffentlichung. Siehe [Redaktionsbetrieb](docs/REDAKTIONSBETRIEB.md).
+> **Hinweis für Agenten:** Die folgenden Deployment-Informationen beschreiben den allgemeinen Repository-/Website-Ablauf, nicht den Agentenbetrieb. Agenten veröffentlichen ausschließlich durch regulären PR-Merge nach allen Gates; direkte Pushes nach `main` bleiben verboten. Siehe [Redaktionsbetrieb](docs/REDAKTIONSBETRIEB.md).
 
 ## 🚀 Deployment
 

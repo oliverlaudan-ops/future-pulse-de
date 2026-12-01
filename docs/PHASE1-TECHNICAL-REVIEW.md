@@ -1,5 +1,7 @@
 # Phase 1 – unabhängiger technischer Nachreview
 
+> Historischer Phase-1-Abnahmebericht. Für den aktuellen Freigabestand gilt [REDAKTIONSBETRIEB.md](REDAKTIONSBETRIEB.md); damalige Veröffentlichungssperren beschreiben nicht den heutigen Betrieb.
+
 **Stand:** 26.11.2026. **Basis:** `origin/main` gegen den aktuellen uncommitted Arbeitsstand in `/root/projects/future-pulse-phase1`, einschließlich neuer Dateien. **Urteil:** Die technischen Findings des vorigen Nachreviews sind behoben. Aus technischer Sicht **Freigabe zur Vorbereitung einer Wartungs-PR**, ausdrücklich **keine Merge-, Deployment-, Artikel- oder Publikationsfreigabe**. In diesem Review wurde ausschließlich dieses Dokument geändert; kein Commit, Push oder PR.
 
 ## Nachprüfung der Findings
