@@ -1,5 +1,7 @@
 # Phase 1: Wartungsänderungen und Abnahme
 
+> Historischer Phase-1-Abnahmebericht. Für den aktuellen Freigabestand gilt [REDAKTIONSBETRIEB.md](REDAKTIONSBETRIEB.md); damalige Veröffentlichungssperren beschreiben nicht den heutigen Betrieb.
+
 ## Analyse und Umfang
 GitHub `origin/main` ist die Basis. Bestehende Regeln wurden in `styleguide/`,
 `SEO-RULES.md`, `blog-automation/`, `docs/CONTENT-METADATA.md` und

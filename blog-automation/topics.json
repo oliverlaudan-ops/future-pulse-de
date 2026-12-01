@@ -136,13 +136,16 @@
   "meta": {
     "version": "1.2",
     "created": "2026-05-29",
-    "description": "Redaktionelle Themenvorschläge; Zeitplan deaktiviert, keine automatische Veröffentlichung autorisiert",
+    "description": "Redaktionelle Themenreserve; NEO-Produktivbetrieb gemäß docs/REDAKTIONSBETRIEB.md freigegeben; Abacus deaktiviert",
     "schedule": {
-      "frequency": "disabled",
-      "days": [],
-      "time": null,
+      "frequency": "weekly",
+      "days": [
+        "tuesday",
+        "friday"
+      ],
+      "time": "09:00",
       "timezone": "Europe/Berlin",
-      "enabled": false
+      "enabled": true
     },
     "lastRefill": "2026-10-09T07:04:44.708550+00:00"
   }

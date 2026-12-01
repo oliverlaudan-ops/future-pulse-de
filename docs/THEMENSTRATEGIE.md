@@ -1,7 +1,7 @@
 # Themenstrategie Future Pulse – Stand 26.11.2026
 
 ## Rahmen und Betriebszustand
-Praxisnahe KI-Kompetenz und Future Skills für deutschsprachige Leser; konkrete Entscheidungen, Grenzen und überprüfbare Beispiele statt Tool-Hype. Grundlage: Styleguide, SEO-Regeln, Queue-Dokumentation und Bestandsprüfung unter `content/blog/`. Kein Artikelauftrag und keine Veröffentlichung. Der Zeitplan ist in der Queue ausdrücklich deaktiviert. **Betriebsfestlegung:** Abacus ist laut Auftrag deaktiviert und nur historisch dokumentiert. Der externe Zustand wurde nicht geprüft; der JSON-Schalter allein belegt keine externe Deaktivierung. Eine externe Taskänderung war nicht beauftragt. Die Queue behält das dokumentierte Schema und `pending`, weil andere Statuswerte nicht dokumentiert sind. `lastRefill` bleibt als historischer Wert unverändert.
+Praxisnahe KI-Kompetenz und Future Skills für deutschsprachige Leser; konkrete Entscheidungen, Grenzen und überprüfbare Beispiele statt Tool-Hype. Grundlage: Styleguide, SEO-Regeln, Queue-Dokumentation und Bestandsprüfung unter `content/blog/`. Kein Artikelauftrag und keine Veröffentlichung. Der damalige deaktivierte Queue-Zeitplan wurde am 01.12.2026 an den freigegebenen NEO-Betrieb angepasst; aktuell gilt [REDAKTIONSBETRIEB.md](REDAKTIONSBETRIEB.md). **Betriebsfestlegung:** Abacus ist laut Auftrag deaktiviert und nur historisch dokumentiert. Der externe Zustand wurde nicht geprüft; der JSON-Schalter allein belegt keine externe Deaktivierung. Eine externe Taskänderung war nicht beauftragt. Die Queue behält das dokumentierte Schema und `pending`, weil andere Statuswerte nicht dokumentiert sind. `lastRefill` bleibt als historischer Wert unverändert.
 
 ## Archiv: Bewertung der fünf vorherigen Einträge
 Die früheren IDs sind hier dokumentiert; alte Behauptungen sind keine belastbaren Fakten.
@@ -44,5 +44,4 @@ Diese redaktionelle Priorisierungsfreiheit schafft keine zusätzlichen
 Veröffentlichungsrechte. Die Freigabegrenzen aus
 [REDAKTIONSBETRIEB.md](REDAKTIONSBETRIEB.md) und
 [NEO-PUBLISHING-GUARDRAILS.md](NEO-PUBLISHING-GUARDRAILS.md) sowie die unabhängigen
-Review-, Hash- und CI-Gates bleiben unverändert. Produktive Zeitplanung, Merge
-und Veröffentlichung bleiben ohne gesonderte ausdrückliche Freigabe deaktiviert.
+Review-, Hash- und CI-Gates bleiben unverändert. Die Produktionsfreigabe vom 28.11.2026 ist im Betriebsplan dokumentiert; reguläre NEO-Läufe und Artikel-PR-Merges sind unter diesen Bedingungen erlaubt.
