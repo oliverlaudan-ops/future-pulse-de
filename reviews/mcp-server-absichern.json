@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "article_path": "content/blog/mcp-server-absichern/index.md",
+  "article_sha256": "7ec355c4ca77960acd2c18e310bd8aa1784bf7a1a4fefff9831606784b72b6b4",
+  "reviewed_head": "d81dbcc84a49237f6bb421c6de75db448ced4c4e",
+  "rule_commit": "d23656d5e95afec212c0281d69e3f33f096b0c89",
+  "status": "passed",
+  "writer": "openai/gpt-6-luna",
+  "reviewer": "openai/gpt-6-sol",
+  "reviewer_session_key": "agent:reviewer:subagent:308be30c-6de8-4264-a22f-6a32e7588f35",
+  "review_date": "2026-12-01",
+  "gates": {
+    "primary_sources": "passed",
+    "factual_accuracy": "passed",
+    "seo": "passed",
+    "duplicate_check": "passed",
+    "internal_links": "passed",
+    "metadata": "passed",
+    "readability": "passed"
+  },
+  "sources": [
+    "https://modelcontextprotocol.io/docs/2025-11-25/tutorials/security/security_best_practices.md",
+    "https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization",
+    "https://modelcontextprotocol.io/specification/2025-11-25/basic/transports",
+    "https://genai.owasp.org/llmrisk/llm01-prompt-injection/"
+  ],
+  "findings": "Unabhängige Schlussprüfung der vollständig erneut gelesenen und exakt gehashten Artikelfassung nach ausschließlicher Finalisierung von draft, ai_review_status und review_date. Die vier im Artikel verlinkten Primär-/Fachquellen am 01.12.2026 live gelesen (HTTP 200): MCP Security Best Practices untersagt Token-Passthrough und erläutert den bedingten Confused-Deputy-Angriff; MCP Authorization bezeichnet Autorisierung als optional und differenziert HTTP von stdio; MCP Transports fordert Origin-Prüfung, 403 bei ungültigem vorhandenem Origin und empfiehlt localhost-Bindung sowie Authentifizierung; OWASP beschreibt indirekte Prompt Injection, Least Privilege und menschliche Kontrolle risikoreicher Aktionen ohne Immunitätsversprechen. Der Artikel stellt diese Grenzen korrekt dar, nutzt ein ausdrücklich fiktives Wiki-Szenario, fordert Testkonten und künstliche Daten und behauptet weder getestete Schutzwirkung noch ein produktionsfertiges Rezept. Transport- und Tokenprüfungen in der Fünf-Punkte-Liste sind im Kontext der vorangehenden HTTP-/stdio-Unterscheidung zu lesen; eine explizite Beschriftung der Tokenfälle als für tokenbasierte HTTP-Anbindungen wäre ein optionaler Klarheitsgewinn. Keine Tokens, realen Geheimnisse, personenbezogenen Beispieldaten oder destruktiven Befehle enthalten. SEO: praktische Suchintention für Teams mit vorhandener MCP-Anbindung erfüllt; Titel 43, Description 154, Slug 20 Zeichen; 1088 lexikalische Body-Wörter, sechs H2, vier Tags und vier Keywords, Hauptkeyword in den ersten 100 Wörtern, aktive Du-Ansprache, Liste, Fazit und explizite TOC-Booleans. Zwei Fließtextlinks und drei Weiterführende-Links zu drei eindeutigen vorhandenen Zielen sind lokal auflösbar und live HTTP 200. Die Quellenliste folgt als Anhang auf die Weiterführende-Sektion; deren Position unmittelbar vor dem Quellenanhang erfüllt den redaktionellen Zweck, ist aber für eine streng wörtliche Endplatzierung optional verschiebbar. Alle 82 anderen Artikel mittels Titel-/Textvergleich gesichtet; der MCP-Grundlagenartikel fokussiert Architektur/Serverbau, Agentenevaluation allgemeine Testmethodik, AgentOps Betriebsgouvernanz und KI-Security allgemeine Risiken; keine erhebliche Duplikation des hier spezifischen Transport-/Audience-/Rechte-/Freigabe-Checks. SEO-Export mit SHA 3000438c2266ee359a0aab31dc48be5b913086432732ee02a90c805890beac1b selbst gelesen: Vergleichsfenster 22.–28.11. gegen 15.–21.11.; sichtbare Query-Summen 3/573 vs. 0/474 sind nicht Property-Summen 11/983 vs. 5/726. Keine belastbare MCP-Nachfrage, Monatsvolumen- oder Google-Top-10-Stichprobe; der Artikel enthält keine solche Behauptung, und die aktuelle SEO-Checkliste macht diese Lücken allein nicht zum Ausschluss. Finaler Hugo-Produktionsbuild erfolgreich: Artikelseite und Homepage-Eintrag ohne Draft-Markierung vorhanden; sieben TOC-Sprunglinks führen nach URL-Dekodierung zu vorhandenen IDs. 20 Unit-Tests bestanden. CI und Live-Deployment sind nach Veröffentlichung gesondert abzuwarten.",
+  "checks": {
+    "title_chars": 43,
+    "description_chars": 154,
+    "slug_chars": 20,
+    "body_words_lexical_approx": 1088,
+    "body_words_whitespace": 1062,
+    "h2_count": 6,
+    "body_internal_links": 2,
+    "related_internal_links": 3,
+    "unique_internal_targets": 3,
+    "existing_articles_compared": 82,
+    "source_http_status": 200,
+    "internal_targets_http_status": 200,
+    "hugo_version": "0.146.0",
+    "hugo_build_exit": 0,
+    "toc_anchor_count": 7,
+    "toc_anchors_valid": true,
+    "homepage_listed": true,
+    "unit_tests_passed": 20,
+    "seo_hub_export": "/root/.openclaw/workspace/coordinator/artifacts/future-pulse-20261201-retry/seo-latest.json",
+    "seo_hub_sha256": "3000438c2266ee359a0aab31dc48be5b913086432732ee02a90c805890beac1b",
+    "seo_hub_ops_commit": "cf4b0b86b7597b031018e4cc5644306d8c8b4b40"
+  },
+  "limitations": [
+    "Kein belastbares absolutes monatliches Suchvolumen oder Google-Top-10-SERP für das Hauptkeyword geprüft; GSC-Impressionen sind dafür kein Ersatz.",
+    "Keine Implementierung, reale MCP-Anbindung oder produktive Rechteprüfung getestet; der Artikel kennzeichnet den Ablauf als Vorschlag.",
+    "Lokaler Hugo-Build und Tests ersetzen weder GitHub-PR-CI noch Pages-Deployment oder Prüfung der öffentlichen Artikelseite.",
+    "Die Zuordnung des SEO-Exports zum Ops-Commit wurde durch den Koordinator per angehefteter GitHub-Contents-API geprüft, nicht durch diesen Reviewer selbst; der lokale Export-Hash wurde selbst bestätigt."
+  ]
+}

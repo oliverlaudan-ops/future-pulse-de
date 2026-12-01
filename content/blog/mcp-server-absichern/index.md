@@ -1,7 +1,7 @@
 ---
 title: "MCP-Server absichern: Rechte richtig setzen"
 date: 2026-12-01
-draft: true
+draft: false
 description: "MCP-Server absichern: Prüfe in 5 Schritten Transport, Tokens und Rechte. Blockiere Aktionen und teste deine Schutzgrenzen. Jetzt Checkliste nutzen. [2026]"
 summary: "Ein praktischer Sicherheitscheck für bestehende MCP-Anbindungen: Transport, Token-Audiences, minimale Rechte und echte Freigaben vor Schreibaktionen."
 tags: ["MCP", "KI-Agenten", "KI-Security", "Automatisierung"]
@@ -18,8 +18,8 @@ ai_generated: true
 ai_model: "openai/gpt-6-luna"
 human_reviewer: ""
 ai_reviewer: "openai/gpt-6-sol"
-ai_review_status: pending
-review_date: ""
+ai_review_status: passed
+review_date: 2026-12-01
 ---
 
 Ein MCP-Server kann einem KI-Assistenten Zugriff auf Dateien, ein Wiki oder ausführbare Werkzeuge geben. Genau deshalb reicht es nicht, nur den Modellprompt sorgfältig zu formulieren. Wenn du einen **MCP-Server absichern** willst, musst du vor allem begrenzen, was Client, Server und angebundene Systeme technisch erlauben. Dieser Beitrag ist kein MCP-Einstieg oder Bau-Tutorial, sondern ein Prüfablauf für eine bereits vorhandene Anbindung. Die Grundlagen zu Architektur und Serveraufbau findest du in unserem [MCP-Überblick](/blog/model-context-protocol-mcp-2026/).
