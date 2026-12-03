@@ -20,185 +20,46 @@ human_reviewer: "Oliver Laudan"
 review_date: 2026-08-11
 ---
 
-## Was ist ein Custom GPT?
+Custom GPT erstellen: Was du in ChatGPT jetzt stattdessen nutzen kannst
 
-Seit 2024 kann jeder mit ChatGPT Plus eigene GPTs erstellen – sogenannte **Custom GPTs**. Das sind spezialisierte Versionen von ChatGPT, die für bestimmte Aufgaben optimiert sind.
+Stand: 3. Dezember 2026. Mit einem privaten ChatGPT-Konto, auch mit Plus oder Pro, kannst du keine neuen Custom GPTs mehr erstellen oder veröffentlichen. OpenAI plant, bestehende Custom GPTs am 11. Dezember 2026 einzustellen. Für manche Unternehmens-Workspaces gelten andere Fristen. OpenAI: GPTs erstellen und bearbeiten (https://help.openai.com/en/articles/8554397-creating-and-editing-gpts) · FAQ zur Umstellung (https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq)
 
-**Beispiele für Custom GPTs:**
-- Ein Writing Coach, der deinen Schreibstil kennt
-- Ein Code Reviewer, der deine Codebasis versteht
-- Ein Marketing-Assistent, der deine Produkte kennt
-- Ein Sprachlern-Tutor mit deiner Muttersprache
+Wenn du einen Assistenten für deine eigenen Texte, Dokumente oder Lernaufgaben brauchst, würde ich heute mit einem ChatGPT-Projekt anfangen. Wenn du bereits ein eigenes GPT hast und denselben Ablauf wiederverwenden willst, prüfe zuerst, ob ChatGPT dir die Migration zu einem Plugin anbietet.
 
-Heute lernst du, wie du in 15 Minuten dein erstes Custom GPT erstellst.
+Ein Projekt einrichten: Beispiel für einen Schreibcoach
 
----
+Angenommen, du willst regelmäßig Blogtexte überarbeiten, ohne in jedem Chat Stil, Zielgruppe und Regeln neu zu erklären. So richtest du das einmal ein:
 
-## Voraussetzungen
+1. Projekt anlegen. Wähle in der Seitenleiste Neues Projekt und nenne es zum Beispiel „Schreibcoach“.
+2. Anweisungen hinterlegen. Öffne über das Menü des Projekts die Projekteinstellungen. Speichere dort, wie ChatGPT deine Texte bearbeiten soll.
+3. Eine gute Vorlage hinzufügen. Lade einen eigenen Beispieltext oder einen kurzen Stil-Leitfaden hoch. Ein gutes Beispiel ist hier nützlicher als zehn mittelmäßige. Verwende nur Dateien, die du dafür verwenden darfst.
+4. In einem neuen Projektchat testen. Gib ChatGPT einen echten Absatz. Prüfe, ob die überarbeitete Fassung kürzer und klarer ist, ohne Fakten oder Ton zu verändern.
 
-Du brauchst:
-- **ChatGPT Plus** oder **Pro** Abo (~$20/Monat)
-- Einen Browser (Chrome, Firefox, Safari)
-- 15 Minuten Zeit
+Projektanweisung zum Kopieren:
 
-Fertig? Los geht's.
+> Überarbeite meine deutschen Blogtexte für Leser ohne Vorwissen. Sprich sie mit „du“ an und erkläre Fachbegriffe beim ersten Auftreten. Lass Zahlen, Zitate und Quellen unverändert. Wenn eine Aussage unklar oder unbelegt ist, markiere sie, statt etwas zu ergänzen. Gib zuerst den überarbeiteten Text aus und nenne danach höchstens drei wichtige Änderungen.
 
----
 
-## Schritt 1: Den GPT Builder öffnen
 
-1. Gehe zu **chat.openai.com**
-2. Klicke links oben auf **"Create a GPT"**
-3. Der GPT Builder öffnet sich
+Erster Testprompt:
 
-Du siehst jetzt zwei Bereiche:
-- **Create:** Konfiguration deines GPTs
-- **Preview:** Live-Vorschau, wie dein GPT antwortet
+> Überarbeite die folgende Einleitung. Kürze Wiederholungen und sag mir danach, ob der Text klar macht, was Leser im Artikel lernen. Wenn ein Beleg fehlt, markiere die Stelle. Hier ist der Text: …
 
----
 
-## Schritt 2: Basis-Konfiguration
 
-Gib folgende Informationen ein:
+Ein Projekt bündelt Chats, Dateien und Anweisungen zu einem Thema. Es erstellt keinen öffentlich gelisteten Assistenten im GPT Store und übernimmt keine Custom Actions aus einem alten GPT. OpenAI: Projekte in ChatGPT (https://help.openai.com/de-de/articles/10169521-projects-in-chatgpt)
 
-### Name
-Wähle einen beschreibenden Namen, z.B. "Marketing Assistent" oder "Code Review Pro"
+Du hast schon ein eigenes Custom GPT?
 
-### Profile Picture
-Optional: Lade ein Bild hoch oder lass ChatGPT eines generieren
+Öffne Meine GPTs und prüfe beim betreffenden GPT, ob Zu Plugin migrieren angeboten wird. Die Verfügbarkeit hängt vom Konto oder Workspace ab. Sichere wichtige Anweisungen und Referenzdateien, solange du darauf zugreifen kannst.
 
-### Description
-Beschreibe kurz, was dein GPT kann. Das hilft Usern zu verstehen, ob sie es nutzen sollten.
+Bei der Migration wird die zuletzt veröffentlichte Version verwendet, nicht dein unveröffentlichter Entwurf. Die GPT-Anweisungen werden zu einem Skill im Plugin, die Wissensdateien werden als Referenzdateien kopiert. Custom Actions und bisherige Freigaben werden nicht automatisch übernommen. Das Plugin startet privat. Teste es deshalb mit zwei oder drei Aufgaben aus deinem Arbeitsalltag, bevor du dich darauf verlässt. OpenAI: Was bei der Migration übertragen wird (https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq)
 
-**Beispiel:**
-> "Dieses GPT hilft dir bei Marketing-Texten. Es kennt deine Produkte, deinen Tone of Voice und schreibt Texte für Blog, Social Media und E-Mails."
+Was ist für dich die bessere Wahl?
+
+Für fortlaufende Arbeit mit eigenen Texten, Notizen und Dateien reicht meist ein Projekt. Wenn du ein bestehendes GPT mit einem festen Ablauf ersetzen willst, ist die Plugin-Migration der naheliegende Weg. Und wenn dein GPT eine externe API nutzte, prüfe diese Verbindung separat. Gerade dieser Teil kommt beim Umzug nicht automatisch mit.
+
 
 ---
 
-## Schritt 3: Die Anweisungen (Instructions)
-
-Das ist der wichtigste Teil. In den Instructions definierst du:
-
-### Wer ist dein GPT?
-Beschreibe die Persönlichkeit und Rolle.
-
-**Beispiel:**
-> "Du bist ein erfahrener Marketing-Profi mit 15 Jahren Erfahrung in B2B SaaS. Du schreibst klare, überzeugende Texte ohne Buzzwords."
-
-### Wie soll es antworten?
-Definiere Stil, Format, Struktur.
-
-**Beispiel:**
-> "Antworte immer strukturiert mit: Kurzfassung, Hauptteil, Call-to-Action. Verwende maximal 150 Wörter pro Antwort."
-
-### Was soll es wissen?
-Gib Kontext und Informationen.
-
-**Beispiel:**
-> "Das Unternehmen verkauft Projektmanagement-Software für Teams bis 50 Personen. Preise: Starter $29/Monat, Pro $79/Monat, Enterprise $199/Monat."
-
-### Was soll es NICHT tun?
-Setze klare Grenzen.
-
-**Beispiel:**
-> "Erfinde keine Preise oder Funktionen. Wenn du dir unsicher bist, sage 'Das weiß ich nicht'."
-
----
-
-## Schritt 4: Starting Conversations
-
-Gib 2-3 Beispiel-Prompts, die User starten können:
-
-**Beispiele:**
-- "Schreibe einen Blog-Post über Projektmanagement"
-- "Erstelle eine Social-Media-Kampagne für unser neues Feature"
-- "Überarbeite diese E-Mail und mach sie kürzer"
-
----
-
-## Schritt 5: Capabilities (Fähigkeiten)
-
-Aktiviere was dein GPT können soll:
-
-| Capability | Beschreibung |
-|-----------|---------------|
-| **Web Browsing** | Surft im Internet, findet aktuelle Infos |
-| **DALL-E Image Generation** | Erstellt Bilder |
-| **Code Interpreter** | Rechnet, schreibt und führt Code aus |
-| **File Search** | Nutzt hochgeladene Dokumente als Wissen |
-
-**Tipp:** Für die meisten Marketing-GPTs brauchst du **Web Browsing** und **File Search**.
-
----
-
-## Schritt 6: Knowledge (Wissen)
-
-Hier kannst du Dateien hochladen, die dein GPT kennen soll:
-
-- **PDFs** mit Produktdokumentation
-- **Style Guides** mit Markenstimme
-- **FAQs** mit häufigen Fragen
-- **Preislisten** mit Konditionen
-
-So weiß dein GPT immer den aktuellen Kontext.
-
----
-
-## Schritt 7: Testen
-
-Teste dein GPT gründlich:
-
-1. Frage etwas Einfaches → Passt der Ton?
-2. Frage etwas Komplexes → Liefert es hilfreiche Antworten?
-3. Frage etwas Grenzwertiges → Reagiert es wie gewünscht?
-
-Passe die Instructions an, bis alles stimmt.
-
----
-
-## Beispiel: Mein Marketing-GPT
-
-**Name:** Marketing Co-Pilot
-
-**Instructions:**
-```
-Du bist ein Marketing-Experte für B2B SaaS-Unternehmen.
-Dein Tone of Voice ist professionell aber approachable.
-Schreibe immer mit klarem Call-to-Action.
-Wenn du Unsicherheiten hast, frage nach.
-```
-
-**Capabilities:** Web Browsing, File Search
-
-**Knowledge:** Preisdokument, Style Guide, FAQ
-
----
-
-## Publishen und Teilen
-
-Wenn alles funktioniert:
-
-1. Klicke **"Save"**
-2. Wähle Sichtbarkeit:
-   - **Only me** – privat
-   - **Anyone with link** – per Link teilbar
-   - **Public** – öffentlich im GPT Store
-
-**Für Unternehmen:** Mit ChatGPT Team oder Enterprise kannst du GPTs für dein Team oder die ganze Organisation teilen.
-
----
-
-## Meta Description
-Custom GPT erstellen: In 15 Minuten zum eigenen KI-Assistenten. Tutorial mit Anleitung für Einsteiger – kein Code nötig.
-
----
-
-*Dieser Beitrag wurde mit KI-Unterstützung erstellt und vor der Veröffentlichung redaktionell geprüft.*
-
----
-
-## Weiterführende Artikel
-
-- [die Anatomie eines perfekten Prompts](/blog/anatomie-perfekter-prompt/)
-- [10 ChatGPT-Prompts für deinen Alltag](/blog/chatgpt-prompts-lebensqualitaet/)
-- [effiziente KI-Textarbeit](/blog/ki-textarbeit-2026/)
+Meta-Beschreibung: Custom GPT erstellen geht mit ChatGPT Plus nicht mehr. So richtest du stattdessen ein Projekt ein oder migrierst ein bestehendes GPT zu einem Plugin.
