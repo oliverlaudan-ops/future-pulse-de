@@ -14,7 +14,7 @@ Beiträge werden ausschließlich in einem Feature-Branch und PR vorbereitet. Dir
 
 ## Zeitplanung und Themenqueue
 
-Der produktive Redaktionslauf ist dienstags und freitags um 09:00 Uhr in `Europe/Berlin` freigegeben. Das Startfenster ist 09:00–09:05 Uhr. Pro Termin höchstens ein neuer Artikel; keine Nachholung verpasster oder abgebrochener Termine. Ein innerhalb des Fensters gestarteter Lauf darf die Prüfung und Veröffentlichung anschließend abschließen.
+Der produktive Redaktionslauf ist dienstags und freitags um 09:00 Uhr in `Europe/Berlin` freigegeben. Das zulässige Startfenster reicht von 09:00 Uhr (einschließlich) bis 10:00 Uhr (ausschließlich), Ortszeit `Europe/Berlin`. Die vier Stunden maximale Laufzeit zählen ab dem tatsächlichen Start und sind unabhängig vom Startfenster. Pro Termin höchstens ein neuer Artikel; keine Nachholung verpasster oder abgebrochener Termine. Ein innerhalb des Fensters gestarteter Lauf darf die Prüfung und Veröffentlichung anschließend abschließen.
 
 Vor jedem Lauf den aktuellen Stand von `origin/main`, offene Artikel-PRs, bereits veröffentlichte Beiträge und den Laufstatus prüfen. Eine technische Laufzeitsperre verhindert parallele Läufe; eine persistente Termin-/Duplikatsperre verhindert einen zweiten Lauf für denselben Termin. Fehlende oder nicht prüfbare Sperren, widersprüchliche aktive Regeln und fehlgeschlagene Gates führen zum protokollierten Abbruch. Keine Wiederholungsschleifen; maximal zwei redaktionelle Korrekturrunden gemäß CONTENT-METADATA.
 
@@ -28,4 +28,5 @@ Abacus AI ist vollständig deaktiviert. Verweise auf Abacus, den Scheduled Task,
 
 - **28.11.2026:** Produktionsfreigabe des Betreibers für den automatischen NEO-Redaktionsbetrieb; die zuvor verbliebene Phase-1-Betriebsregel wurde dabei nicht angeglichen.
 - **01.12.2026:** Oliver hat nach dem dadurch blockierten 09:00-Uhr-Lauf ausdrücklich die Korrektur der Repository-Regeln beauftragt. Diese Fassung dokumentiert die Freigabe und ersetzt die früheren Phase-1-Sperren. Historische Abnahmeberichte sind keine aktuellen Betriebssperren.
+- **04.12.2026:** Das dokumentierte Startfenster an die Betreiberfreigabe vom 28.11. und den bestehenden NEO-Cron-Auftrag angeglichen. Der am 04.12. gestoppte Lauf wird nicht nachgeholt.
 - Die Dokumentationskorrektur behauptet keine neue technische End-to-End-Abnahme und verändert keinen externen Scheduler. Die Laufzeit-/Duplikatsperren und alle Review-/CI-Gates bleiben vor tatsächlicher Ausführung zu prüfen. Der gestoppte Lauf vom 01.12. wird nicht automatisch nachgeholt.
