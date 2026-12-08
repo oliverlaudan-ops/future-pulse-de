@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "article_path": "content/blog/ki-it-support-sicherer-pilot/index.md",
+  "article_sha256": "e869f9020dfbba9abfdecb56a89afd597cd253343946033dacf2db2e27440c2a",
+  "reviewed_head": "d7f0112ae369cdb50df0a4c88d5ffd2a9c42f5e5",
+  "rule_commit": "f774dae84c0720586498d6093bd1e563f2d855f1",
+  "status": "passed",
+  "writer": "openai/gpt-6-luna",
+  "writer_sessions": [
+    "agent:writer:subagent:1623eb5a-9b70-497e-b1ec-880fe8cfed79",
+    "agent:writer:subagent:55909f92-db63-4705-aeef-a526c644cece"
+  ],
+  "writer_runs": [
+    "b74560b9-b944-42d5-8a78-acaf19214990",
+    "d4480b63-cd52-41ab-b1fd-75b728ae6e21"
+  ],
+  "reviewer": "openai/gpt-6-sol",
+  "reviewer_session_key": "agent:reviewer:subagent:f0e6c8f3-f71c-4eb8-b110-1bbbb0345aa2",
+  "reviewer_session_id": "543b7297-f3cd-494a-87c4-88208d0d27ea",
+  "review_date": "2026-12-08",
+  "gates": {
+    "primary_sources": "passed",
+    "factual_accuracy": "passed",
+    "seo": "passed",
+    "duplicate_check": "passed",
+    "internal_links": "passed",
+    "metadata": "passed",
+    "readability": "passed"
+  },
+  "sources": [
+    "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+    "https://csrc.nist.gov/glossary/term/least_privilege",
+    "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"
+  ],
+  "findings": "Unabhängiger Schlussreview des exakten Artikel-SHA nach Metadatenfinalisierung am Checkout d7f0112. OWASP LLM01:2025 und NIST Least Privilege am 08.12.2026 selbst live abgerufen (je HTTP 200) und mit den Aussagen im Artikel verglichen: direkte/indirekte Prompt Injection, fehlende vollständige Abwehr durch RAG/Fine-Tuning, mögliche Offenlegung/Funktionsmissbrauch und minimale Nutzer-/Prozessrechte sind belegt. Eigene Dienstidentität, Leserechte, menschliche Entwurfsfreigabe, Testset und Stopps sind als Gestaltungsempfehlungen, nicht als nachgewiesene Helpdesk-Wirksamkeit formuliert. Das VPN-Szenario ist ausdrücklich fiktiv. Keine Autonomie-, ROI-, Zeitersparnis- oder Rechtskonformitätsgarantie. EUR-Lex-DSGVO-Primärtext ließ sich nicht extrahieren; der Artikel legt dies offen, leitet daraus keine konkreten Rechtsbehauptungen ab und fordert fallbezogene Prüfung. Inhalt deckt Pilotumfang, Ausschlüsse, Rechte/Datenfluss, Prompt Injection, menschliche Prüfung, Messkriterien, Abbruch und Alternative ab. Datenschutz und Sicherheitsrisiken werden nicht mit technischen Schutzbeweisen verwechselt. SEO: Titel 32, Description 156, Slug 28 Zeichen; ca. 1151 Body-Wörter (Whitespace), neun H2, vier Tags und vier Keywords; Suchbegriff zu Beginn, Du-Ansprache, Liste, Fazit, 2 Links im Fließtext und 3 weiterführende Links; keine Bild-Alt-Pflicht ohne Bild. Fixer SEO-Export SHA 85af2ad557ca071a8a7a2d48f9bed4c0d0bda92f798197910ae711e030eec176 selbst gelesen: 29.11.–05.12., generiert 08.12. 05:30Z, Property 7/7 Tage mit 3 Klicks/1086 Impressionen; sichtbare Queries separat 0/689. Keine Helpdesk-Nachfrage, Monatsvolumen oder Google-Top-10 daraus abgeleitet. Unverifizierte Monatsvolumen/SERP-Stichprobe allein sind nach Styleguide 08 kein Ausschluss. 84 andere Markdown-Artikel mittels Titel-/Wortüberschneidung verglichen und nahe Themen Customer Support, KI-Security, Agenten-Evaluation, Datenschutz und MCP direkt gelesen; spezifischer interner Helpdesk-Pilot mit Zugriffs- und Abbruchdesign ist kein erhebliches Duplikat. Vier eindeutige interne Ziele lokal im Build und live je HTTP 200 aufrufbar. Hugo v0.146.0 Produktionsbuild --minify nach /tmp erfolgreich; gerenderte Artikelseite mit geöffnetem TOC und zehn gültigen Ankerzielen, dynamischer Homepage-Eintrag vorhanden; 20 Unit-Tests und rendered-blog Validator bestanden. Lokaler Befund ist eine redaktionelle Freigabe, nicht GitHub-CI- oder Deployment-Nachweis.",
+  "checks": {
+    "title_chars": 32,
+    "description_chars": 156,
+    "slug_chars": 28,
+    "body_words_whitespace": 1151,
+    "h2_count": 9,
+    "body_internal_links": 2,
+    "related_internal_links": 3,
+    "unique_internal_targets": 4,
+    "existing_articles_compared": 84,
+    "source_http_status": {
+      "owasp": 200,
+      "nist": 200,
+      "eurlex": "not_extracted"
+    },
+    "internal_targets_http_status": 200,
+    "hugo_version": "0.146.0",
+    "hugo_build_exit": 0,
+    "toc_anchor_count": 10,
+    "toc_anchors_valid": true,
+    "toc_open": true,
+    "homepage_listed": true,
+    "unit_tests_passed": 20,
+    "rendered_validator_exit": 0,
+    "seo_export_path": "/tmp/fp-seo-20261208.json",
+    "seo_export_sha256": "85af2ad557ca071a8a7a2d48f9bed4c0d0bda92f798197910ae711e030eec176",
+    "seo_export_ops_commit": "1bdbd0a91c9875bd8fb5804e29ebf9b97b4a5fc4"
+  },
+  "limitations": [
+    "EUR-Lex-Primärtext nicht auswertbar; keine konkrete Rechtsauskunft im Artikel, vor realem Piloteinsatz fallbezogene juristische Prüfung nötig.",
+    "Monatliches Keyword-Suchvolumen, organische Google-Top-10 und konkrete Nachfrage für Helpdesk nicht verifiziert; keine diesbezüglichen Zahlen im Artikel.",
+    "Keine echte Helpdesk-Integration, Berechtigungsprüfung, Wirksamkeits- oder Datenschutzprüfung getestet; der Artikel beschreibt ein Soll-Design.",
+    "Die Zuordnung des SEO-Exports zum Ops-Commit wurde laut Auftrag durch den Koordinator per angehefteter API verifiziert; selbst wurden Dateiinhalt und Hash, nicht der fremde Git-Blob geprüft.",
+    "Lokaler Build und Tests ersetzen weder PR-CI noch Pages-Deployment und Prüfung der öffentlichen neuen Artikelseite."
+  ]
+}
