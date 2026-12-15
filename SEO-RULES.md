@@ -1,6 +1,6 @@
 # Future Pulse SEO – Regeln für neue Artikel
 
-**Stand:** 2026-05-18 | **Verantwortlich:** NEO (Redaktionskoordination)
+**Stand:** 2026-05-18 | **Verantwortlich:** [Redaktionsleitung](docs/REDAKTIONSBETRIEB.md)
 
 ---
 
