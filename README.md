@@ -74,7 +74,7 @@ future-pulse-de/
 
 ## Redaktionsbetrieb für Agenten
 
-Der freigegebene NEO-Produktivbetrieb (Di/Fr 09:00 Europe/Berlin) steht in [docs/REDAKTIONSBETRIEB.md](docs/REDAKTIONSBETRIEB.md). Artikel ausschließlich über Feature-Branch und PR mit unabhängigem Schlussreview und grüner CI veröffentlichen. Reguläre PR-Merges sind freigegeben; direkte Agenten-Pushes nach `main` bleiben verboten. Die folgenden allgemeinen Anleitungen erweitern diese Rechte nicht. Abacus bleibt deaktiviert.
+Wer die Redaktion betreibt und welche Aktionen freigegeben sind, steht in [docs/REDAKTIONSBETRIEB.md](docs/REDAKTIONSBETRIEB.md). Artikel erfordern Feature-Branch, PR, unabhängiges Schlussreview und grüne CI. Direkte Agenten-Pushes nach `main` bleiben verboten. Die folgenden allgemeinen Anleitungen erweitern diese Rechte nicht. Abacus bleibt deaktiviert.
 
 ## ✏️ Neuen Blog-Artikel erstellen
 
