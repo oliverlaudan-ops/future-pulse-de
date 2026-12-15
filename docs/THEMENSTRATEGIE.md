@@ -29,13 +29,13 @@ Keine ungeprüften Prozentzahlen, ROI-, Zeit- oder Autonomiebehauptungen überne
 
 
 ## Laufende Themenprüfung und Priorisierung
-Vor jedem regulären Redaktionslauf prüft NEO die Themenreserve erneut auf
+Vor jedem regulären Redaktionslauf prüft die Redaktionsleitung die Themenreserve erneut auf
 Aktualität, belastbare und weiterhin zugängliche Primärquellen sowie Duplikate
 und thematische Überschneidungen mit bestehenden Artikeln und laufenden Entwürfen.
 Nicht mehr geeignete Themen werden mit Begründung zurückgestellt oder überarbeitet;
 ein Queue-Eintrag ersetzt weder Recherche noch Faktencheck.
 
-NEO darf die Themenpriorität aufgrund neuer Entwicklungen eigenständig ändern.
+Die Redaktionsleitung darf die Themenpriorität aufgrund neuer Entwicklungen eigenständig ändern.
 Die Queue ist eine veränderliche Themenreserve, kein starrer Veröffentlichungsplan.
 Die Keywords beschreiben die jeweilige Suchintention; sie sind keine gemessenen
 Suchvolumen- oder Rankingzusagen.
@@ -44,4 +44,4 @@ Diese redaktionelle Priorisierungsfreiheit schafft keine zusätzlichen
 Veröffentlichungsrechte. Die Freigabegrenzen aus
 [REDAKTIONSBETRIEB.md](REDAKTIONSBETRIEB.md) und
 [NEO-PUBLISHING-GUARDRAILS.md](NEO-PUBLISHING-GUARDRAILS.md) sowie die unabhängigen
-Review-, Hash- und CI-Gates bleiben unverändert. Die Produktionsfreigabe vom 28.11.2026 ist im Betriebsplan dokumentiert; reguläre NEO-Läufe und Artikel-PR-Merges sind unter diesen Bedingungen erlaubt.
+Review-, Hash- und CI-Gates bleiben unverändert. Über den zulässigen Betrieb entscheidet allein der aktuelle Freigabestand im Betriebsplan.
