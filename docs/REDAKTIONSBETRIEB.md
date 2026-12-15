@@ -2,13 +2,13 @@
 
 ## Aktueller Betreiber und Freigabe
 
-**Stand 15.12.2026 · Vorbereitung des Probebetriebs · Produktion gesperrt**
+**Stand 15.12.2026 · Produktionsbetrieb freigegeben ab Übernahme in `main`**
 
-Oliver (Repository-Inhaber) hat Chatty (ChatGPT DOT) als Redaktionsleitung für die Vorbereitung benannt. Beide bisherigen NEO-Jobs sind pausiert. Die frühere Produktionsfreigabe für NEO gilt nicht mehr. Ausschließlich dieser Abschnitt legt den aktuellen Betreiber und den Umfang seiner Freigabe fest.
+Oliver (Repository-Inhaber) autorisiert ausschließlich Chatty (ChatGPT DOT) als Redaktionsleitung für die regulären Termine gemäß „Zeitplanung und Themenqueue“. Beide NEO-Jobs bleiben pausiert. Die frühere Freigabe für NEO gilt nicht mehr.
 
-- Erst nach gesondertem Auftrag darf Chatty einmalig einen kurzen Testentwurf auf einem separaten Testbranch vorbereiten, unabhängig prüfen lassen und als Draft-PR mit `draft: true` und passendem `passed_draft_only`-Nachweis zur CI einreichen. Nach der Prüfung endet der Versuch mit einem Bericht. Kein Merge, keine Veröffentlichung, keine Wiederholung.
-- Produktionsläufe und Artikel-Merges bleiben bis zu Olivers ausdrücklicher Produktionsfreigabe und deren Dokumentation hier gesperrt. Vor einer Aktivierung prüfen, dass kein anderer Betreiber parallel startet. Der Test belegt keine unbeaufsichtigte Merge-Berechtigung.
-- Zeitplan und Merge-Regeln unten gelten erst im freigegebenen Produktivbetrieb. Ein Test verbraucht keinen regulären Termin und holt keinen ausgefallenen Termin nach.
+- Chatty darf reguläre Artikel-PRs ohne menschliche Einzelfreigabe nach `main` mergen, wenn alle unten beschriebenen Voraussetzungen erfüllt sind. Dazu gehören die unabhängige Schlussprüfung der exakten Artikelfassung mit SHA-256-Nachweis, der Status `passed` und eine erfolgreiche `pr-validation` für den unveränderten finalen PR-Head. Es gelten alle Schutzregeln. Die Freigabe umfasst keine Wartungs-PRs.
+- Der [Probelauf in PR #30](https://github.com/oliverlaudan-ops/future-pulse-de/pull/30) ist abgeschlossen. Der Testentwurf bleibt von dieser Freigabe ausgenommen. Sein Nachweis `passed_draft_only` erlaubt keinen Merge.
+- Die Automatisierung wird separat eingerichtet. Vor der Aktivierung ist zu prüfen, dass kein anderer Betreiber parallel startet. Ausgefallene Termine werden nicht nachgeholt.
 
 ## Geltungsbereich und Regelhierarchie
 
