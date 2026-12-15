@@ -136,7 +136,7 @@
   "meta": {
     "version": "1.2",
     "created": "2026-05-29",
-    "description": "Redaktionelle Themenreserve; NEO-Produktivbetrieb gemäß docs/REDAKTIONSBETRIEB.md freigegeben; Abacus deaktiviert",
+    "description": "Redaktionelle Themenreserve. Zeitplan nur als Metadaten. Freigabestand siehe docs/REDAKTIONSBETRIEB.md. Abacus deaktiviert.",
     "schedule": {
       "frequency": "weekly",
       "days": [
