@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "article_path": "content/blog/ki-forecasts-validieren/index.md",
+  "article_sha256": "63f7c8173f32d4254f21b881af900a379aa5f01f9d48ff7fbd4050f7066255e1",
+  "rule_commit": "dc02d1ca532bc7a8906f6bd94e67f8c821e49bbd",
+  "status": "passed",
+  "writer": "OpenAI ChatGPT / Chatty",
+  "reviewer": "OpenAI ChatGPT / separater Future-Pulse-Reviewer",
+  "review_date": "2026-12-18",
+  "gates": {
+    "primary_sources": "passed",
+    "factual_accuracy": "passed",
+    "seo": "passed",
+    "duplicate_check": "passed",
+    "internal_links": "passed",
+    "metadata": "passed",
+    "readability": "passed"
+  },
+  "sources": [
+    "https://otexts.com/fpp3/toolbox.html#sec-tscv",
+    "https://otexts.com/fpp3/toolbox.html#sec-simple-methods",
+    "https://otexts.com/fpp3/toolbox.html#sec-accuracy"
+  ],
+  "findings": "primary_sources: Hyndman/Athanasopoulos belegen rollierenden Ursprung ohne Zukunftsdaten, naive/saisonal-naive Vergleichsmethoden und MAE; drei Artikellinks liefern HTTP 200 auf Toolbox-Abschnitte.\nfactual_accuracy: Modellfehler (Prognose−Ist) −2/−4/−6 T€ → MAE 4 T€, stets Unterschätzung; Baseline −10/+10/+15 T€ → MAE 11,666… T€; fiktive Stichprobe begrenzt, fairer Horizont, damalige Datenstände, Holdout und Paralleltest korrekt.\nseo: 40 Zeichen Titel, 160 Zeichen Beschreibung mit Keyword/5/Nutzen/CTA/[2026], Keyword früh, Checkliste und sieben H2. GitHub-SEO-Export durch den Reviewer verifiziert bis 15.12.; kein Suchvolumen unterstellt.\nduplicate_check: Vollständiger Repo-Baum und Live-RSS geprüft. KI-Buchhaltung enthält Cashflow als Use Case, aber kein chronologisches Controlling-Prüfprotokoll. Banking und Pilot-/Datenqualitätstexte sind andere Suchintentionen.\ninternal_links: Datenqualität, IT-Support-Pilot und KI-Buchhaltung live jeweils HTTP 200. Zwei Kontextlinks, drei weitere Links unter abgetrennter H2; defekter Newsletter-Link entfernt.\nmetadata: YAML gelesen, vollständige Felder, tatsächlicher KI-Reviewer getrennt vom Writer, kein menschliches Review, Reviewdatum und passed korrekt, ToC-Flags true, drei Tags und Keywords.\nreadability: 860 Wörter inklusive Tabellenbeschriftung vor weiterführender Sektion; verständliche Du-Ansprache, fünf handlungsorientierte Schritte, Fazit und Checkliste; Baseline und MAE erklärt.",
+  "limitations": [
+    "Nur für die unveränderten geprüften Artikelbytes; kein Ersatz für GitHub-CI oder Live-Verifikation."
+  ]
+}
