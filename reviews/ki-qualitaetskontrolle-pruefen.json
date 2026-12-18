@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "article_path": "content/blog/ki-qualitaetskontrolle-pruefen/index.md",
+  "article_sha256": "e4062e40bc384b21e670b83f72fc1a7958418036dcabff3acc022a4d07b976d1",
+  "rule_commit": "68e8c591bbebf584dc3f530f1f3b06ac7058d351",
+  "status": "passed_draft_only",
+  "writer": "OpenAI ChatGPT / Chatty",
+  "reviewer": "OpenAI ChatGPT / separater Future-Pulse-Reviewer",
+  "review_date": "2026-12-15",
+  "gates": {
+    "primary_sources": "passed",
+    "factual_accuracy": "passed",
+    "seo": "passed",
+    "duplicate_check": "passed",
+    "internal_links": "passed",
+    "metadata": "passed",
+    "readability": "passed"
+  },
+  "sources": [
+    "https://www.mvtec.com/research-teaching/datasets/mvtec-ad",
+    "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/"
+  ],
+  "findings": "Die am Schreiben unbeteiligte Prüfinstanz hat die finalen Artikelbytes nach einer begrenzten Korrekturrunde erneut gehasht und alle sieben Gates für den Draft-only-Test freigegeben. MVTec AD (Abschnitte Abstract, Evaluation Code, License Terms) und der NIST AI RMF Core (Abschnitt 5.3, Tabelle 3, Measure 2.3) wurden anhand der Originalseiten geprüft. Die Endfassung nennt den Ausschluss kommerzieller MVTec-Nutzung, trennt Benchmark und betriebliche Daten und überträgt keine Benchmark-Fehlerquote auf die Linie. Die fiktive Rechnung stimmt: 2/20 = 10 %, 30/980 ≈ 3,1 %, (18+950)/1000 = 96,8 %. Datenaufteilung auf Bauteilebene, getrennte Fehlerraten und Mitlaufen ohne automatische Teilefreigabe sind fachlich schlüssig. Titel (42 Zeichen), Beschreibung (150 Zeichen), kurzer Slug und Hauptkeyword erfüllen die SEO-Vorgaben; der Entwurf behauptet keine Suchvolumina. Die lokale Inhaltssuche und der Vergleich mit dem Industrie-Überblick zeigen Nähe, aber eine andere Suchabsicht: ein Testverfahren für eine Prüfstelle statt sechs Einsatzfelder und ROI. Zwei beschreibende Links im Text, drei Empfehlungen und der korrigierte Abschluss-Trenner sind vorhanden; alle drei Ziele existieren im geprüften Repository-Stand und sind keine Drafts. Draft-Status, tatsächliches Prüfdatum, unterschiedliche Rollenkennungen, leeres human_reviewer sowie beide ToC-Felder wurden abgeglichen. Der Prüfer zählte 825 Textwörter einschließlich Listen, ohne Überschriften, Frontmatter und Weiterführungsblock. Du-Ansprache, fünf nachvollziehbare Schritte und das Rechenbeispiel tragen den Text.",
+  "limitations": [
+    "Nur für Draft-CI freigegeben, nicht für Merge oder Veröffentlichung.",
+    "Die Prüfinstanz hat den privaten SEO-Export nicht selbst eingesehen. Suchvolumina wurden nicht behauptet.",
+    "GitHub-CI, gerenderte Vorschau und Live-URLs waren nicht Gegenstand der unabhängigen redaktionellen Prüfung."
+  ]
+}
