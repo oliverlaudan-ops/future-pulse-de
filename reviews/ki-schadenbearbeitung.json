@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "article_path": "content/blog/ki-schadenbearbeitung/index.md",
+  "article_sha256": "646c2ed9a6e8f49691fbd3449ed2b6011158af00c47a9ff15e08bc3c23c5df4b",
+  "rule_commit": "e5fcd1a6823be6234ea207ed7cfec10427f316a9",
+  "status": "passed",
+  "writer": "OpenAI ChatGPT / Chatty",
+  "reviewer": "OpenAI ChatGPT / separater Future-Pulse-Reviewer",
+  "review_date": "2026-12-22",
+  "gates": {
+    "primary_sources": "passed",
+    "factual_accuracy": "passed",
+    "seo": "passed",
+    "duplicate_check": "passed",
+    "internal_links": "passed",
+    "metadata": "passed",
+    "readability": "passed"
+  },
+  "sources": [
+    "https://www.eiopa.europa.eu/publications/opinion-artificial-intelligence-governance-and-risk-management_en",
+    "https://www.eiopa.europa.eu/eiopa-publishes-opinion-ai-governance-and-risk-management-2025-08-06_en",
+    "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+    "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/"
+  ],
+  "findings": "primary_sources: Official EIOPA publication and contemporaneous official explanatory release, plus NIST AI RMF 1.0; independently verified NIST primary text in official HTML section §5.3 Measure. The cited PDF responded with bytes but the transfer was slow; claims were cross-checked against official HTML.\nfactual_accuracy: EIOPA dated 6 Aug 2025, addressed to national supervisors with risk-based and proportionate approach, data governance, traceability/recordkeeping and oversight; no legal qualification/approval implied. NIST Measure supports benchmark comparisons, repeatable assessments, and documentation/testing before and during use as voluntary technical orientation. 2/10=20% missed and 3/20=15% unnecessary, correct separate denominators, synthetic not performance evidence.\nseo: Search intent insurer back-office preparing a bounded human-reviewed assistant; genuine test protocol differentiates from msg.CAP product treatment, writer export through Dec 19 showed no matching query and no unsupported ranking/volume claim. Independently counted 38-char title, 155-char description with CTA/year, keyword early, short slug, ~1,009 text words, 7 clear H2s with natural relevant terms and ≤6 words, 3 tags/keywords, 2 inline links plus exact closing section.\nduplicate_check: Full base tree and article body grep; no claims-specific slug/article; generic AI eval/IT support, Banking/fraud, and adjacent data/AI governance do not duplicate this workflow. Live repo open PR check returned only excluded draft #30 (industrial vision).\ninternal_links: 200 at exact live destinations /blog/ki-datenqualitaet-unternehmen-2026/, /blog/mcp-server-absichern/, /blog/ki-governance-agentops-2026/, /blog/ki-agenten-evaluieren/.\nmetadata: Parsed YAML, real distinct AI writer/reviewer, no human review asserted, actual review date, passed, generated true, draft false, TOC Booleans and no cover asset/alt needed.\nreadability: du voice, concrete scenario, five progressive sections, table/checklist/rechenbeispiel, CTA and summary, max four sentences per prose paragraph after correction. Repo docs & three linked principal style documents inspected at matching base.",
+  "limitations": [
+    "Unabhängige Inhaltsprüfung gilt nur für die unveränderten geprüften Bytes; kein Ersatz für CI, Merge oder Deployment."
+  ]
+}
