@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "article_path": "content/blog/lokale-coding-ki-testen/index.md",
+  "article_sha256": "43c5a8d88d8b8c3d4e6fb4a579fe60b6763370118d4f75e2bd37381a9b52c814",
+  "rule_commit": "b190459a49ed7c41385e978862ccb6ebb8f7b866",
+  "status": "passed",
+  "writer": "OpenAI ChatGPT / Chatty",
+  "reviewer": "OpenAI ChatGPT / separater Future-Pulse-Reviewer",
+  "review_date": "2026-12-25",
+  "gates": {
+    "primary_sources": "passed",
+    "factual_accuracy": "passed",
+    "seo": "passed",
+    "duplicate_check": "passed",
+    "internal_links": "passed",
+    "metadata": "passed",
+    "readability": "passed"
+  },
+  "sources": [
+    "https://docs.ollama.com/api/generate",
+    "https://docs.ollama.com/context-length",
+    "https://docs.ollama.com/modelfile",
+    "https://docs.ollama.com/faq",
+    "https://docs.ollama.com/api/tags",
+    "https://github.com/openai/human-eval",
+    "https://arxiv.org/abs/2107.03374",
+    "https://curl.se/docs/manpage.html"
+  ],
+  "findings": "primary_sources: Die drei im Artikel verlinkten Primärquellen sind abrufbar und unterstützen die jeweiligen Aussagen. Die Ollama-Dokumentation bestätigt API und Kontextmessung; HumanEval und die zugehörige Originalpublikation bestätigen die funktionale Codeprüfung. Ergänzende Originaldokumentation bestätigt Generierungsparameter und curl-Zeitlimit.\nfactual_accuracy: POST-Endpunkt, stream: false, options, temperature, num_ctx und num_predict sind korrekt. Die Felder eval_count und eval_duration sowie Nanosekunden als Einheit sind bestätigt. Rechnung: 240 ÷ (12 Mrd. ÷ 1 Mrd.) = 20 Token/s. Sechs Aufgaben × drei Durchgänge = 18 Versuche. Modell A verfehlt mit 15 Erfolgen die Mindestzahl 16, Modell B verletzt mit einer Zeitüberschreitung das zusätzliche Zuverlässigkeitskriterium. Zahlen sind ausdrücklich fiktiv, keine behaupteten Modellmessungen. Die Sicherheitsvorkehrungen für generierten Code entsprechen der Warnung der HumanEval-Autoren.\nseo: Titel 40 Zeichen, Beschreibung 153 Zeichen einschließlich Zahl, Nutzen, CTA, Jahr; Hauptkeyword im Titel, früh in der Beschreibung und im ersten Absatz. Sprechender Slug, sieben H2, rund 1.042 Wörter ohne Codeblöcke, vier Tags und vier Keywords. Die Tags existieren im Bestand. Die bereitgestellten GSC-Daten sprechen für ein verwandtes Leserinteresse; Impressionen und Positionen werden nicht als monatliches Suchvolumen ausgegeben. Die ergänzende Wettbewerbssuche zeigte sowohl Modellrankings als auch Benchmark-Werkzeuge und Evaluation eigener Aufgaben; der Artikel positioniert sich bewusst als Vergleichsanleitung statt als unbelegte Rangliste.\nduplicate_check: Basis b190459a49ed7c41385e978862ccb6ebb8f7b866, 86 Artikelpfade und die im Preflight enthaltenen Branches und PRs geprüft. Kein bestehender Kandidatenpfad, kein Vorgang für den Redaktionstermin 25.12.2026. Vergleich insbesondere mit lokalen Modellübersichten, Ollama-Datenschutzartikel, Coding-Tools, Coding-Agents, Agenten-Evaluation, SLM und Code-Review. Bestehende Artikel behandeln Modellwahl, Einrichtung, Datenschutz, Tools oder Agentenprozesse; der neue Artikel ergänzt ein konkretes lokales Coding-Testverfahren samt funktionaler Bewertung, Laufzeitdaten und Speicherbeobachtung. Der offene ausgeschlossene Draft #30 betrifft industrielle Qualitätskontrolle und wird nicht berührt.\ninternal_links: Alle fünf internen Links sind im Repository vorhanden, ihre Zielartikel haben draft: false, und die öffentliche Website liefert jeweils den erwarteten Artikel. Zwei beschreibende Links im Fließtext, drei in der abschließenden Sektion Weiterführende Artikel.\nmetadata: YAML erfolgreich geparst. Autor Oliver Laudan, draft: false, beide ToC-Booleans, vier Tags und Keywords, AI-Erstellung transparent gekennzeichnet, menschlicher Reviewer leer, unabhängige Reviewer-Identität korrekt, Prüfdatum 25.12.2026. Der Status passed ist durch diese tatsächlich abgeschlossene unabhängige Prüfung bestätigt.\nreadability: Verständliche deutsche Du-Ansprache, klare fünf Arbeitsschritte, kurze Absätze, erklärte Fachbegriffe, praktische Tabellen, Codebeispiel, Fazit und abschließende Leserfrage. Keine unnötigen Versprechen oder vorgetäuschten Tests.",
+  "limitations": [
+    "Nicht blockierende methodische Verbesserungsmöglichkeiten für eine später ausführlichere Benchmark-Anleitung wären separate Dateinamen pro Versuch und das explizite Entladen anderer Modelle vor einer Testserie. Der bestehende Artikel benennt jedoch bereits die entscheidenden Vergleichsbedingungen, Aufwärmversuche, Messgrenzen und Fehlerprotokollierung. Er erhebt keinen Anspruch auf einen standardisierten oder repräsentativen Benchmark.",
+    "Keine Dateien bearbeitet, kein GitHub-Schreibzugriff, kein lokaler Modelltest behauptet. CI, finaler PR-Abgleich, Merge und Deployment bleiben gesonderte verpflichtende Schritte der Redaktionsleitung."
+  ]
+}
