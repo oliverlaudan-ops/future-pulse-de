@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "article_path": "content/blog/rag-testen/index.md",
+  "article_sha256": "0c3ffc2f2107c5529c1bbf0e4b9a9aa3a6250a81aefc830e6900d7ea6f751787",
+  "rule_commit": "f49f68ee9f4b0d40c18c3ba3348d99f7791fe2ec",
+  "status": "passed",
+  "writer": "OpenAI ChatGPT / Chatty",
+  "reviewer": "OpenAI ChatGPT / separater Future-Pulse-Reviewer",
+  "review_date": "2026-12-29",
+  "gates": {
+    "primary_sources": "passed",
+    "factual_accuracy": "passed",
+    "seo": "passed",
+    "duplicate_check": "passed",
+    "internal_links": "passed",
+    "metadata": "passed",
+    "readability": "passed"
+  },
+  "sources": [
+    "https://aclanthology.org/2024.eacl-demo.16/",
+    "https://learn.microsoft.com/azure/foundry/concepts/evaluation-evaluators/rag-evaluators?view=foundry"
+  ],
+  "findings": "primary_sources: Originalarbeit Es et al. EACL 2024 (Abstract, DOI 10.18653/v1/2024.eacl-demo.16) confirms context relevance vs faithful use vs generation quality; Microsoft own official documentation verified curl redirect 302 → en-us HTTP 200, canonical page sections System evaluation and Process evaluation substantiate retrieval and groundedness/relevance/completeness split, no asserted tool requirements or performance guarantees.\nfactual_accuracy: RAG pipeline/top-k explicitly scoped to transmitted context, hit rate any relevant passage distinct from full evidence, 8/10=80%, 6/10=60% given 8 complete minus 2 generation errors and other failures, 2/3 negative cases separate; invented examples labelled; no inference of production-readiness; held-out questions, variable answers, outdated versions, context observability and missing evidence explicitly addressed.\nseo: 41-char title, 156-char description with number benefit CTA year, slug rag-testen, >800 words, seven H2s (each ≤6 words), first-paragraph exact keyword; 4 tags/4 keywords, ToC on/open, two in-text + three final links. Search intent is manual practical evaluation of internal document Q&A. Independently searched German RAG testing alternatives: Philogic Labs covers gold sets and three layers, it-trainings.de covers recall and training, WZ-IT covers metrics and rights, BotServ focuses RAGAS, Fraunhofer IESE webinar PDF covers separate pipeline evaluation. These search snippets provide competition context, not a Google ranking/volume audit. Distinct offering: accessible no-install fictitious source/version/multi-source/negative-case example with clear denominators and targeted next experiments. Supplied GSC page-level 31 impressions, 0 clicks, position 24.2 through Dec26 not query volume; exact query/monthly volume unverified, permitted as styleguide 08 states.\nduplicate_check: preflight base f49f68ee9f4b0d40c18c3ba3348d99f7791fe2ec tree, 34 PRs and five branches, only open PR #30 unrelated/excluded; no existing rag-testen path or Dec29 publication/branch; existing RAG intro discusses tools, setup, chunking, brief troubleshooting but not structured evaluation; agent evaluation focuses tool traces, knowledge management architecture and ingestion. Reviewed queue six topics already published or #30; reserve not fixed per THEMENSTRATEGIE.\ninternal_links: all five targets exist draft:false in base and curl -L returned HTTP 200 individually (rag-erklaert-chatgpt-eigene-dokumente, ki-agenten-evaluieren, ki-wissensmanagement-unternehmen-2026, ki-dokumentation-automatisieren, lokale-coding-ki-testen).\nmetadata: YAML parses; draft:false and genuine independent review completed today, empty human reviewer, truthful AI author/reviewer, date, boolean ToC, 4 tags/keywords, empty cover appropriate no image, Oliver Laudan author.\nreadability: German du, concise headings, paragraphs ≤4 sentences, RAG/Top-k explained, coherent examples/tables/list/CTA and precise limitations; no blockers.",
+  "limitations": [
+    "Unabhängiger Reviewer bestätigte ausdrücklich passed für exakt diesen SHA-256; keine Änderungen oder Schreibzugriffe durch Reviewer. CI, Merge und Live-Kontrolle bleiben getrennte Schritte der Redaktionsleitung."
+  ]
+}
