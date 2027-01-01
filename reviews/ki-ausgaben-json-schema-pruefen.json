@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "article_path": "content/blog/ki-ausgaben-json-schema-pruefen/index.md",
+  "article_sha256": "b0b6285977010943649a41b910923a10881e551f5757430f2ae93efa0d67a106",
+  "rule_commit": "5e8ba3ca3d35d1ca2c6131a6dd10885c33d4cf87",
+  "status": "passed",
+  "writer": "OpenAI ChatGPT / Chatty",
+  "reviewer": "OpenAI ChatGPT / separater Future-Pulse-Reviewer",
+  "review_date": "2027-01-01",
+  "gates": {
+    "primary_sources": "passed",
+    "factual_accuracy": "passed",
+    "seo": "passed",
+    "duplicate_check": "passed",
+    "internal_links": "passed",
+    "metadata": "passed",
+    "readability": "passed"
+  },
+  "sources": [
+    "https://json-schema.org/understanding-json-schema/reference/object",
+    "https://json-schema.org/understanding-json-schema/reference/enum",
+    "https://developers.openai.com/api/docs/guides/structured-outputs"
+  ],
+  "findings": "primary_sources passed – am 01.01. live offizielle JSON-Schema-Referenzen object/enum (required, additionalProperties, erlaubte Werte) und OpenAI Structured Outputs (unterstützter Schemaumfang, Ablehnungen, API-Fehler, unvollständige Antworten sowie fachliche Regeln) geprüft; keine Performanzversprechen.\nfactual_accuracy passed – Schema und Beispiel aus exakten Markdown-Codeblöcken geparst, Draft202012Validator.check_schema erfolgreich, unabhängige Testlogik A–G ergab accept / schema reject / schema reject / schema reject / id reject / content reject / route review, exakt wie Tabelle; kein Modelllauf behauptet; wörtlicher Beleg ist ausdrücklich keine fachliche Garantie.\nseo passed – 41 Zeichen Titel, 159 Zeichen Beschreibung (Zahl, Nutzen, CTA, Jahr), 1108 Wörter Body einschließlich Code/Links, sieben H2 ≤6 Wörter, Keyword früh, 4 Tags/Keywords, 2 In-Text-/3 Schlusslinks. [2027] ist sachlich zulässige Aktualisierung der 2026 datierten Vorlage (allgemeine Regel [Jahr], Jahreszahl, Datum 2026-MM-DD ist offensichtlich zeitgebundenes Muster); kein Regelwiderspruch. GSC Export unabhängig gelesen (2027-01-01, Zeitraum 23–29.12.), vorhandenes Agenten-Tutorial 55 Impressionen, 0 Klicks, Pos13.5, keine JSON-Query in sichtbaren Listen oder Monatsvolume belegt. Konkurrenz-Stichprobe aus tatsächlich sichtbaren Suchergebnissen Bonfert (Systemübergabe/Versionierung), Casiopeya (Structured Outputs/API), Tokenwerk (Quellenabgleich), Agenturzentral (Schema/Tests), Zendral (Geschäftsregeln), einclick (Berechtigung/Zustandswechsel); keine Google-Top10- oder Volumenaussage. Eigener Beitrag: konkretes synthetisches Ticket mit Schema, sieben erwarteten Negativ-/Positivtests und getrenntem Routing.\nduplicate_check passed – unabhängig GitHub tree (419 Einträge, untruncated, keine JSON-Schema/strukturierte/KI-Ausgaben-Pfade), alle 33 PRs (einzig offen #30 fremdes Testthema), fünf Branches ohne Terminkollision; bestehende Agenten-Evaluation = Workflow-Tests, IT-Support-Pilot = Prozess/Limitierung, Multi-Agent = Architektur, Idempotenz = Wiederholungen, Tutorial = Aufbau; keine eigenständige Schema-/Beleg-Testanleitung dort.\ninternal_links passed – alle 5 live mittels HTTPS HTTP200, passende Artikel auf Base draft:false.\nmetadata passed – YAML korrekt, ShowToc/TocOpen/draft bool, tatsächliches Prüfdatum, kein human reviewer, unterschiedliche Writer-/Reviewer-Rolle, Originaldatei unverändert.\nreadability passed – strukturierte deutsche Du-Ansprache, klare Beispiele und Begriffserklärungen, konkrete Grenzen, kurze Absätze, Tabellen/Liste/CTA. Keine Blocker, keine Änderung ausgeführt. CI/Merge/Deploy getrennt prüfen.",
+  "limitations": [
+    "Separater nativer Reviewer bestätigt passed für exakt diesen SHA-256; kein Modell-Benchmark. CI, Merge und Live-Kontrolle bleiben getrennte Schritte der Redaktionsleitung."
+  ]
+}
